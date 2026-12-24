@@ -185,13 +185,13 @@
   "staticData": {
     "node:Gmail Trigger": {
       "Gmail Trigger": {
-        "lastTimeChecked": 1798034384,
+        "lastTimeChecked": 1798109705,
         "possibleDuplicates": [
-          "1a2a3336d83b4acf"
+          "1a2a7b0dc9c96ce4",
+          "1a2a781f5e1bfe17",
+          "1a2a7817470eb159"
         ],
-        "pendingMessageIds": [
-          "1a2a33366ab0d426"
-        ],
+        "pendingMessageIds": [],
         "noProgressTicks": 0,
         "failedFetches": [
           [
